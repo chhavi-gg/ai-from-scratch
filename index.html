@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI From Scratch</title>
+<meta name="description" content="Four tiny AI programs you can play with in the browser: guess the next word, sort spam, search, and train a neural network.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI From Scratch">
+<meta property="og:description" content="Four tiny AI programs you can play with in the browser: guess the next word, sort spam, search, and train a neural network.">
+<meta property="og:url" content="https://chhavi-gg.github.io/ai-from-scratch/">
+<meta property="og:image" content="https://chhavi-gg.github.io/ai-from-scratch/docs/page.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<header>
+  <h1>AI, small enough to see through</h1>
+  <p>Four tiny programs that show the ideas behind AI. Change anything and watch what happens. The <a href="https://github.com/chhavi-gg/ai-from-scratch">code is short enough to read</a>.</p>
+</header>
+
+<section id="next">
+  <div class="say">
+    <h2>Guess the next word</h2>
+    <p>It counted which word follows which in a short text. That's all it knows. Pick a word, or let it pick.</p>
+    <details>
+      <summary>Change what it learns from</summary>
+      <textarea id="text" rows="6" aria-label="Text to learn from"></textarea>
+    </details>
+  </div>
+  <div class="try">
+    <p id="sentence" aria-live="polite"></p>
+    <div id="options"></div>
+    <div class="row"><button id="pick" class="main">Let it pick</button><button id="again">Start again</button></div>
+  </div>
+</section>
+
+<section id="spam">
+  <div class="say">
+    <h2>Sort spam</h2>
+    <p>It learned from a few labelled messages. Each word pushes towards spam or normal, and the pushes are added up.</p>
+    <p>"are you free today" is a normal question, but it has only seen "free" in spam. Teach it that it's normal.</p>
+  </div>
+  <div class="try">
+    <label for="message">Message</label>
+    <input id="message" type="text" value="are you free today" autocomplete="off">
+    <p id="verdict" aria-live="polite"></p>
+    <div id="clues"></div>
+    <div class="row"><button data-teach="normal">Teach it: normal</button><button data-teach="spam">Teach it: spam</button><button id="forget">Forget my examples</button></div>
+    <details><summary id="count"></summary><ul id="examples"></ul></details>
+  </div>
+</section>
+
+<section id="search">
+  <div class="say">
+    <h2>Search by similarity</h2>
+    <p>Each text becomes a list of numbers. Rare words count for more, and similar lists score higher.</p>
+    <p>Search for "tomato" and it misses "tomatoes". It matches exact words, not meaning.</p>
+    <details>
+      <summary>Change the texts it searches</summary>
+      <textarea id="documents" rows="6" aria-label="Texts to search, one on each line"></textarea>
+    </details>
+  </div>
+  <div class="try">
+    <label for="query">Search</label>
+    <input id="query" type="text" value="train my puppy" autocomplete="off">
+    <ol id="results" aria-live="polite"></ol>
+  </div>
+</section>
+
+<section id="network">
+  <div class="say">
+    <h2>Train a neural network</h2>
+    <p>The goal: answer 1 when exactly one input is 1. It guesses, measures its mistake, and nudges every weight a little.</p>
+    <p>Each corner of the square is one question. Two opposite corners should turn orange and the other two blue. With one hidden neuron it can't. With two it sometimes gets stuck.</p>
+  </div>
+  <div class="try">
+    <div class="net">
+      <figure><canvas id="map" width="48" height="48" role="img" aria-label="What the network answers for every pair of inputs"></canvas><div id="corners"></div><figcaption>Its answer everywhere</figcaption></figure>
+      <figure><svg id="wires" viewBox="0 0 200 200" role="img" aria-label="The network's weights"></svg><figcaption>Its weights. Thicker is stronger</figcaption></figure>
+    </div>
+    <figure><svg id="curve" viewBox="0 0 400 90" preserveAspectRatio="none" role="img" aria-label="The mistake over time"></svg><figcaption id="loss" role="status"></figcaption></figure>
+    <div class="row"><button id="train" class="main">Train</button><button id="reset">New network</button>
+      <label>Hidden neurons <select id="hidden"><option>1</option><option>2</option><option selected>4</option><option>8</option></select></label></div>
+  </div>
+</section>
+
+<footer>These are teaching versions with tiny made-up data. Nothing you type leaves this page.</footer>
+<script type="module" src="web/page.js"></script>
+</body>
+</html>

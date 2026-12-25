@@ -2,6 +2,10 @@
 
 Four small Python programs that show the ideas behind AI. Each one fits on a couple of screens and uses only what comes with Python, so nothing is hidden inside a library.
 
+**[Try all four in your browser](https://chhavi-gg.github.io/ai-from-scratch/)**. Nothing to install, and nothing you type leaves the page.
+
+![A trained network: two corners answer 1 and two answer 0](docs/page.jpg)
+
 | Program | The idea | You see it |
 | --- | --- | --- |
 | [1_next_word.py](1_next_word.py) | Predict what comes next | Write its own short sentences |
@@ -45,6 +49,8 @@ cd ai-from-scratch
 python 1_next_word.py
 ```
 
+The browser version is the same four programs in JavaScript. Read [web/ai.js](web/ai.js) next to the Python files to compare them.
+
 ## Break it, then fix it
 
 Changing these programs teaches more than reading them.
@@ -62,7 +68,10 @@ These are teaching versions with tiny made-up data. For real work, use a tested 
 
 ```bash
 python -m unittest
+node --test
 ```
+
+The second line checks the browser version, and needs Node.js.
 
 ## Licence
 
