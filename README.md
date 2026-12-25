@@ -2,6 +2,8 @@
 
 Four small Python programs that show the ideas behind AI. Each one fits on a couple of screens and uses only what comes with Python, so nothing is hidden inside a library.
 
+![Guess, check, adjust and try again until it is close enough](docs/how.jpg)
+
 **[Try all four in your browser](https://chhavi-gg.github.io/ai-from-scratch/)**. Nothing to install, and nothing you type leaves the page.
 
 ![A trained network: two corners answer 1 and two answer 0](docs/page.jpg)
