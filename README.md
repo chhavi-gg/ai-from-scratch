@@ -8,6 +8,14 @@ Four small Python programs that show the ideas behind AI. Each one fits on a cou
 
 ![A trained network: two corners answer 1 and two answer 0](docs/page.jpg)
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | Anyone who wants to know what happens inside an AI. The browser version needs no code |
+| **Know first** | Nothing for the page. Simple Python for the files |
+| **Why it matters** | Once you have seen an AI guess, learn and fail, it stops being magic, and you know when not to trust it |
+| **At the end** | You can explain in plain words how an AI predicts, learns from examples and searches |
+| **Time and cost** | About 1 hour to play, 3 hours to read the code. Free |
+
 | Program | The idea | You see it |
 | --- | --- | --- |
 | [1_next_word.py](1_next_word.py) | Predict what comes next | Write its own short sentences |
@@ -65,6 +73,20 @@ Changing these programs teaches more than reading them.
 ## What this is not
 
 These are teaching versions with tiny made-up data. For real work, use a tested library such as scikit-learn or PyTorch.
+
+## Three ideas to try
+
+- **Easy:** Give the word guesser a page of your own writing.
+- **Medium:** Teach the spam filter ten messages from your own language.
+- **Harder:** Train the small network on a different rule, and draw what it learned.
+
+## Where this is used at work
+
+Spam filters, search boxes and phone keyboards use bigger versions of these ideas. Machine learning engineers, analysts and testers need to know where they fail.
+
+## Next step
+
+Learn to read the code in [Python for AI](https://github.com/chhavi-gg/python-for-ai-step-by-step), or see the whole route in [the AI path](https://github.com/chhavi-gg/agentic-ai-learning-path).
 
 ## Check your changes
 
